@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sky Gallery | Udan Airline</title>
+    <meta name="description" content="Explore Udan Airline aircraft, destinations, and premium travel visuals.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header class="site-header">
+        <a class="brand" href="index.html" aria-label="Udan Airline home">
+            <img src="udan-removebg-preview.png" alt="Udan Airline logo">
+            <span>Udan Airline</span>
+        </a>
+        <nav class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="flight.html">Flights</a>
+            <a href="service.html">Services</a>
+            <a href="about.html">About</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+        <a class="nav-action" href="flight.html">Find Flights</a>
+    </header>
+
+    <main>
+        <section class="page-hero" style="--hero-image: url('airback.webp');">
+            <div class="section-inner page-hero-content">
+                <span class="eyebrow">Sky Gallery</span>
+                <h1>The feeling of premium flight.</h1>
+                <p>Browse a cinematic look at Udan aircraft, destination energy, and the calm visual language of luxury aviation.</p>
+            </div>
+        </section>
+
+        <section class="section ivory">
+            <div class="section-inner">
+                <div class="gallery-stage">
+                    <article class="gallery-slide active">
+                        <img src="air1.webp" alt="Udan aircraft in flight">
+                        <div class="gallery-caption">
+                            <h2>Aircraft presence</h2>
+                            <p>Modern routes, composed service, and a premium identity from first view.</p>
+                            <div class="gallery-controls">
+                                <button type="button" data-gallery-prev aria-label="Previous slide">&lt;</button>
+                                <button type="button" data-gallery-next aria-label="Next slide">&gt;</button>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="gallery-slide">
+                        <img src="du.jpg" alt="Dubai destination view">
+                        <div class="gallery-caption">
+                            <h2>Dubai escapes</h2>
+                            <p>Luxury hospitality, warm evenings, and skyline arrivals.</p>
+                            <div class="gallery-controls">
+                                <button type="button" data-gallery-prev aria-label="Previous slide">&lt;</button>
+                                <button type="button" data-gallery-next aria-label="Next slide">&gt;</button>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="gallery-slide">
+                        <img src="to.jpg" alt="Tokyo destination view">
+                        <div class="gallery-caption">
+                            <h2>Tokyo elegance</h2>
+                            <p>Business rhythm, heritage calm, and refined city travel.</p>
+                            <div class="gallery-controls">
+                                <button type="button" data-gallery-prev aria-label="Previous slide">&lt;</button>
+                                <button type="button" data-gallery-next aria-label="Next slide">&gt;</button>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-inner">
+            <div>
+                <h3>Udan Airline</h3>
+                <p>Premium aeroplane booking, destination discovery, and luxury air travel support.</p>
+            </div>
+            <div>
+                <h3>Explore</h3>
+                <a href="index.html">Home</a>
+                <a href="flight.html">Flights</a>
+                <a href="service.html">Services</a>
+            </div>
+            <div>
+                <h3>Discover</h3>
+                <a href="about.html">About</a>
+                <a href="try.html">Privilege</a>
+                <a href="1.html">Route Spotlight</a>
+            </div>
+            <div>
+                <h3>Contact</h3>
+                <p>info@udanairline.com</p>
+                <p>+123 456 7890</p>
+                <p>Available 24/7</p>
+            </div>
+        </div>
+    </footer>
+
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+    <script src="script.js"></script>
+</body>
+
+</html>

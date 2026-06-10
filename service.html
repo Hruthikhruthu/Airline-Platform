@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Services | Udan Airline</title>
+    <meta name="description" content="Premium Udan Airline services including flight booking, baggage care, onboard dining, lounge access, and concierge support.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header class="site-header">
+        <a class="brand" href="index.html" aria-label="Udan Airline home">
+            <img src="udan-removebg-preview.png" alt="Udan Airline logo">
+            <span>Udan Airline</span>
+        </a>
+        <nav class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="flight.html">Flights</a>
+            <a class="active" href="service.html">Services</a>
+            <a href="about.html">About</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+        <a class="nav-action" href="flight.html">Find Flights</a>
+    </header>
+
+    <main>
+        <section class="page-hero" style="--hero-image: url('air1.webp');">
+            <div class="section-inner page-hero-content">
+                <span class="eyebrow">Luxury aviation services</span>
+                <h1>Every detail handled.</h1>
+                <p>Udan services are designed for guests who want the airport, cabin, and arrival experience to feel calm, quick, and beautifully managed.</p>
+            </div>
+        </section>
+
+        <section class="section ivory">
+            <div class="section-inner split-grid">
+                <article class="media-card">
+                    <img src="air2.avif" alt="Premium aircraft cabin service">
+                    <div class="media-copy">
+                        <h3>From booking to arrival</h3>
+                        <p>Our platform combines flight search, concierge support, baggage care, and cabin experiences into one elegant journey.</p>
+                    </div>
+                </article>
+
+                <div class="accordion" aria-label="Udan services">
+                    <div class="accordion-item open">
+                        <button class="accordion-trigger" type="button">Flight Booking <span>+</span></button>
+                        <div class="accordion-content">Book domestic and international routes with preferred cabin class, flexible dates, and premium fare guidance from the Udan travel desk.</div>
+                    </div>
+                    <div class="accordion-item">
+                        <button class="accordion-trigger" type="button">Baggage Services <span>+</span></button>
+                        <div class="accordion-content">Premium guests receive clear allowance guidance, careful handling, and priority baggage support for a smoother airport experience.</div>
+                    </div>
+                    <div class="accordion-item">
+                        <button class="accordion-trigger" type="button">Onboard Meals <span>+</span></button>
+                        <div class="accordion-content">Enjoy curated meals, beverage pairings, and dietary options prepared for comfort during short and long-haul journeys.</div>
+                    </div>
+                    <div class="accordion-item">
+                        <button class="accordion-trigger" type="button">Lounge Access <span>+</span></button>
+                        <div class="accordion-content">Relax, work, and dine before boarding in selected premium lounges with calm seating and concierge attention.</div>
+                    </div>
+                    <div class="accordion-item">
+                        <button class="accordion-trigger" type="button">Priority Check-In <span>+</span></button>
+                        <div class="accordion-content">Move through airport formalities with faster counters, boarding support, and personal assistance for schedule changes.</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section sand">
+            <div class="section-inner">
+                <div class="section-heading">
+                    <h2>Built for premium travellers.</h2>
+                    <p>Quiet service, flexible support, and clear choices make the travel day feel more controlled from the first click.</p>
+                </div>
+                <div class="card-grid three">
+                    <article class="info-card">
+                        <span class="tag">Before flight</span>
+                        <h3>Personal trip planning</h3>
+                        <p>Cabin comparison, route timing, destination guidance, and support for business or family travel.</p>
+                    </article>
+                    <article class="info-card">
+                        <span class="tag">At airport</span>
+                        <h3>Calm ground flow</h3>
+                        <p>Priority check-in, lounge direction, baggage help, and boarding updates in one support path.</p>
+                    </article>
+                    <article class="info-card">
+                        <span class="tag">In cabin</span>
+                        <h3>Comfort-led service</h3>
+                        <p>Spacious seating, thoughtful meals, attentive crew, and a polished arrival experience.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-inner">
+            <div>
+                <h3>Udan Airline</h3>
+                <p>Premium aeroplane booking, destination discovery, and luxury air travel support.</p>
+            </div>
+            <div>
+                <h3>Explore</h3>
+                <a href="index.html">Home</a>
+                <a href="flight.html">Flights</a>
+                <a href="about.html">About Us</a>
+            </div>
+            <div>
+                <h3>More</h3>
+                <a href="contact.html">Contact</a>
+                <a href="slideshow.html">Gallery</a>
+                <a href="try.html">Privilege</a>
+            </div>
+            <div>
+                <h3>Contact</h3>
+                <p>info@udanairline.com</p>
+                <p>+123 456 7890</p>
+                <p>Available 24/7</p>
+            </div>
+        </div>
+    </footer>
+
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+    <script src="script.js"></script>
+</body>
+
+</html>

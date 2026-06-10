@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Udan Airline | Luxury Flights</title>
+    <meta name="description" content="Book premium flights, curated destinations, and luxury air travel experiences with Udan Airline.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header class="site-header">
+        <a class="brand" href="index.html" aria-label="Udan Airline home">
+            <img src="udan-removebg-preview.png" alt="Udan Airline logo">
+            <span>Udan Airline</span>
+        </a>
+        <nav class="nav-links">
+            <a class="active" href="index.html">Home</a>
+            <a href="flight.html">Flights</a>
+            <a href="service.html">Services</a>
+            <a href="about.html">About</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+        <a class="nav-action" href="#booking">Book Now</a>
+    </header>
+
+    <main>
+        <section class="home-hero" style="--hero-image: url('airback3.jpg');">
+            <div class="hero-grid">
+                <div>
+                    <span class="eyebrow">Private comfort, global reach</span>
+                    <h1>Udan Airline</h1>
+                    <p class="hero-copy">A premium aeroplane platform for travellers who expect beautiful cabins, effortless booking, smooth service, and memorable arrivals across the world.</p>
+                    <div class="hero-stats">
+                        <div class="stat">
+                            <strong>72+</strong>
+                            <span>Luxury destinations</span>
+                        </div>
+                        <div class="stat">
+                            <strong>24/7</strong>
+                            <span>Concierge support</span>
+                        </div>
+                        <div class="stat">
+                            <strong>4.9</strong>
+                            <span>Guest satisfaction</span>
+                        </div>
+                    </div>
+                </div>
+
+                <section class="booking-panel" id="booking" aria-label="Flight booking platform">
+                    <div class="booking-tabs" role="tablist" aria-label="Booking options">
+                        <button class="tab-button active" type="button" data-tab="Search Flight">Search</button>
+                        <button class="tab-button" type="button" data-tab="Manage Booking">Manage</button>
+                        <button class="tab-button" type="button" data-tab="Check In">Check In</button>
+                        <button class="tab-button" type="button" data-tab="Flight Status">Status</button>
+                    </div>
+                    <div class="booking-body">
+                        <div class="panel-title">
+                            <h2 id="panelHeading">Search Flight</h2>
+                            <span>Priority fare desk</span>
+                        </div>
+                        <form class="booking-form" id="flightForm">
+                            <div class="form-row">
+                                <div class="field">
+                                    <label for="from">From</label>
+                                    <input id="from" name="from" type="text" placeholder="Delhi" autocomplete="off" required>
+                                </div>
+                                <div class="field">
+                                    <label for="to">To</label>
+                                    <input id="to" name="to" type="text" placeholder="Dubai" autocomplete="off" required>
+                                </div>
+                            </div>
+                            <div class="form-row">
+                                <div class="field">
+                                    <label for="date">Departure</label>
+                                    <input id="date" name="date" type="date" required>
+                                </div>
+                                <div class="field">
+                                    <label for="passengers">Guests</label>
+                                    <select id="passengers" name="passengers" required>
+                                        <option value="1">1 passenger</option>
+                                        <option value="2">2 passengers</option>
+                                        <option value="3">3 passengers</option>
+                                        <option value="4">4 passengers</option>
+                                        <option value="5">5 passengers</option>
+                                    </select>
+                                </div>
+                            </div>
+                            <div class="field">
+                                <label for="cabin">Cabin</label>
+                                <select id="cabin" name="cabin" required>
+                                    <option value="Premium Economy">Premium Economy</option>
+                                    <option value="Business Class">Business Class</option>
+                                    <option value="First Class">First Class</option>
+                                    <option value="Signature Suite">Signature Suite</option>
+                                </select>
+                            </div>
+                            <button class="pill-button" type="submit">Show Curated Flights</button>
+                            <p class="booking-note" id="bookingNote" aria-live="polite"></p>
+                        </form>
+                    </div>
+                </section>
+            </div>
+        </section>
+
+        <section class="section fleet">
+            <div class="section-inner">
+                <div class="section-heading">
+                    <h2>Designed for a richer way to fly.</h2>
+                    <p>Every touchpoint is built to feel calm, polished, and personal, from choosing a flight to stepping into a quieter cabin.</p>
+                </div>
+                <div class="fleet-grid">
+                    <article class="feature-aircraft">
+                        <img src="air1.webp" alt="Premium aircraft in flight">
+                        <div class="aircraft-copy">
+                            <h3>Signature long-haul comfort</h3>
+                            <p>Spacious seating, attentive service, priority boarding, and refined dining make every journey feel considered from runway to arrival.</p>
+                        </div>
+                    </article>
+                    <div class="service-list">
+                        <article class="service-item">
+                            <span class="service-icon">01</span>
+                            <div>
+                                <h3>Smart flight discovery</h3>
+                                <p>Search premium routes with cabin class, date, passenger, and destination details in one focused booking panel.</p>
+                            </div>
+                        </article>
+                        <article class="service-item">
+                            <span class="service-icon">02</span>
+                            <div>
+                                <h3>Luxury ground support</h3>
+                                <p>Priority desk guidance, lounge access, baggage care, and smooth check-in for a more composed airport day.</p>
+                            </div>
+                        </article>
+                        <article class="service-item">
+                            <span class="service-icon">03</span>
+                            <div>
+                                <h3>Curated destinations</h3>
+                                <p>Explore high-demand international routes selected for business trips, holidays, and elevated weekend escapes.</p>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section destinations">
+            <div class="section-inner">
+                <div class="section-heading">
+                    <h2>Popular premium routes.</h2>
+                    <p>Choose a destination and the booking platform will prepare your route instantly.</p>
+                </div>
+                <div class="destination-grid">
+                    <article class="destination-card">
+                        <img src="du.jpg" alt="Dubai skyline destination">
+                        <div class="destination-copy">
+                            <span>Desert luxury</span>
+                            <h3>Dubai</h3>
+                            <p>Fly into world-class hospitality, skyline views, luxury shopping, and warm evening escapes.</p>
+                            <button class="text-button route-button" type="button" data-to="Dubai">Explore Routes</button>
+                        </div>
+                    </article>
+                    <article class="destination-card">
+                        <img src="to.jpg" alt="Tokyo city destination">
+                        <div class="destination-copy">
+                            <span>Urban elegance</span>
+                            <h3>Tokyo</h3>
+                            <p>Discover refined dining, neon streets, heritage gardens, and seamless business travel.</p>
+                            <button class="text-button route-button" type="button" data-to="Tokyo">Book Tokyo</button>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="section membership dark">
+            <div class="section-inner membership-grid">
+                <div>
+                    <span class="eyebrow">Udan Privilege</span>
+                    <h2>Travel that remembers you.</h2>
+                    <p>Join a premium travel circle with faster service, personal preferences, elevated cabins, and route support shaped around the way you fly.</p>
+                </div>
+                <div class="tier-list">
+                    <div class="tier">
+                        <div>
+                            <strong>Gold Concierge</strong>
+                            <span>Priority assistance for booking, baggage, meals, and schedule changes.</span>
+                        </div>
+                        <em>Included</em>
+                    </div>
+                    <div class="tier">
+                        <div>
+                            <strong>Suite Upgrades</strong>
+                            <span>Preferred access to first class and signature suite inventory on select routes.</span>
+                        </div>
+                        <em>Priority</em>
+                    </div>
+                    <div class="tier">
+                        <div>
+                            <strong>Lounge Network</strong>
+                            <span>Quiet pre-flight spaces for work, dining, and rest before departure.</span>
+                        </div>
+                        <em>Global</em>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-inner">
+            <div>
+                <h3>Udan Airline</h3>
+                <p>Premium aeroplane booking, destination discovery, and luxury air travel support.</p>
+            </div>
+            <div>
+                <h3>Explore</h3>
+                <a href="flight.html">Flights</a>
+                <a href="service.html">Services</a>
+                <a href="about.html">About Us</a>
+            </div>
+            <div>
+                <h3>Support</h3>
+                <a href="contact.html">Contact</a>
+                <a href="flight.html">Manage Booking</a>
+                <a href="flight.html">Flight Status</a>
+            </div>
+            <div>
+                <h3>Contact</h3>
+                <p>info@udanairline.com</p>
+                <p>+123 456 7890</p>
+                <p>Available 24/7</p>
+            </div>
+        </div>
+    </footer>
+
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+    <script src="script.js"></script>
+</body>
+
+</html>

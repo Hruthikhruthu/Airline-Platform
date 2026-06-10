@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | Udan Airline</title>
+    <meta name="description" content="Contact Udan Airline concierge for premium booking support, route guidance, and travel assistance.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header class="site-header">
+        <a class="brand" href="index.html" aria-label="Udan Airline home">
+            <img src="udan-removebg-preview.png" alt="Udan Airline logo">
+            <span>Udan Airline</span>
+        </a>
+        <nav class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="flight.html">Flights</a>
+            <a href="service.html">Services</a>
+            <a href="about.html">About</a>
+            <a class="active" href="contact.html">Contact</a>
+        </nav>
+        <a class="nav-action" href="flight.html">Find Flights</a>
+    </header>
+
+    <main>
+        <section class="page-hero" style="--hero-image: url('airback3.jpg');">
+            <div class="section-inner page-hero-content">
+                <span class="eyebrow">Udan Concierge</span>
+                <h1>Tell us where you want to fly.</h1>
+                <p>Our premium travel desk can help with bookings, special requests, group travel, baggage questions, and destination planning.</p>
+            </div>
+        </section>
+
+        <section class="section ivory">
+            <div class="section-inner contact-grid">
+                <section class="glass-panel">
+                    <div class="panel-padding">
+                        <div class="panel-title">
+                            <h2>Send a Request</h2>
+                            <span>24/7 desk</span>
+                        </div>
+                        <form class="stack-form" id="contactForm">
+                            <div class="form-row">
+                                <div class="field">
+                                    <label for="contactName">Name</label>
+                                    <input id="contactName" name="name" type="text" placeholder="Your name" required>
+                                </div>
+                                <div class="field">
+                                    <label for="contactEmail">Email</label>
+                                    <input id="contactEmail" name="email" type="email" placeholder="you@example.com" required>
+                                </div>
+                            </div>
+                            <div class="form-row">
+                                <div class="field">
+                                    <label for="contactRoute">Preferred route</label>
+                                    <input id="contactRoute" name="route" type="text" placeholder="Delhi to Dubai">
+                                </div>
+                                <div class="field">
+                                    <label for="contactCabin">Cabin</label>
+                                    <select id="contactCabin" name="cabin">
+                                        <option>Business Class</option>
+                                        <option>First Class</option>
+                                        <option>Signature Suite</option>
+                                        <option>Premium Economy</option>
+                                    </select>
+                                </div>
+                            </div>
+                            <div class="field">
+                                <label for="contactMessage">Request</label>
+                                <textarea id="contactMessage" name="message" placeholder="Tell us about your trip, timing, guests, or special service request." required></textarea>
+                            </div>
+                            <button class="pill-button" type="submit">Submit Request</button>
+                            <p class="form-note" id="contactNote" aria-live="polite"></p>
+                        </form>
+                    </div>
+                </section>
+
+                <aside class="contact-map">
+                    <div>
+                        <span class="eyebrow">Priority support</span>
+                        <h3>Udan travel desk</h3>
+                        <p>info@udanairline.com</p>
+                        <p>+123 456 7890</p>
+                        <p>Open all day for premium booking and route support.</p>
+                    </div>
+                </aside>
+            </div>
+        </section>
+
+        <section class="section sand">
+            <div class="section-inner">
+                <div class="section-heading">
+                    <h2>What we can help with.</h2>
+                    <p>Send one request and the concierge team can guide the right next step.</p>
+                </div>
+                <div class="card-grid three">
+                    <article class="contact-card">
+                        <span class="tag">Booking</span>
+                        <h3>Premium fares</h3>
+                        <p>Find routes, compare cabins, and plan flexible travel for business or holidays.</p>
+                    </article>
+                    <article class="contact-card">
+                        <span class="tag">Airport</span>
+                        <h3>Ground support</h3>
+                        <p>Ask about baggage, check-in, lounges, assistance, and priority services.</p>
+                    </article>
+                    <article class="contact-card">
+                        <span class="tag">Groups</span>
+                        <h3>Private requests</h3>
+                        <p>Coordinate guest travel, special occasions, and curated destination plans.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-inner">
+            <div>
+                <h3>Udan Airline</h3>
+                <p>Premium aeroplane booking, destination discovery, and luxury air travel support.</p>
+            </div>
+            <div>
+                <h3>Explore</h3>
+                <a href="index.html">Home</a>
+                <a href="flight.html">Flights</a>
+                <a href="service.html">Services</a>
+            </div>
+            <div>
+                <h3>Discover</h3>
+                <a href="about.html">About</a>
+                <a href="slideshow.html">Gallery</a>
+                <a href="try.html">Privilege</a>
+            </div>
+            <div>
+                <h3>Contact</h3>
+                <p>info@udanairline.com</p>
+                <p>+123 456 7890</p>
+                <p>Available 24/7</p>
+            </div>
+        </div>
+    </footer>
+
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+    <script src="script.js"></script>
+</body>
+
+</html>
